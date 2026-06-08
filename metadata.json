@@ -1,0 +1,6 @@
+{
+  "name": "Portal e-Pembelajaran GAPD1032",
+  "description": "Portal e-Pembelajaran multipages interaktif untuk kursus GAPD1032 Asas Pembelajaran Digital di IPG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
